@@ -35,7 +35,7 @@ classifiers = [
 dependencies = [
     "anyio>=4.0",
     "fastmcp>=4.0.3,<5",
-    "imapclient>=4.0.1,<5",
+    "imapclient>=4.0.1,<6",
     "mcp>=2.2.0,<3",
 ]
 
